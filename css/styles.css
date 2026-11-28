@@ -1,5 +1,5 @@
 /*
- * Theme bundles: `editor` (purple accent) vs `planner` (coral accent from #e55939).
+ * Theme bundles: `editor` (purple accent) vs `planner` (orange accent #eb5528).
  * <html data-platform="editor"|"planner"> — main.js: planner layout off → editor chrome, on → planner.
  * Light surfaces: color-mix(in srgb, accent, white) for chip/pill wash.
  */
@@ -15,19 +15,17 @@
 }
 
 :root[data-platform='planner'] {
-  /* Editing OFF / planning: accent HSL is SOT (matches former oklch(0.642 0.181 34.31) ≈ #e55939). */
-  --planner-accent-h: 10deg;
-  --planner-accent-s: 78%;
-  --planner-accent-l: 56%;
-  --palette-accent: hsl(
-    var(--planner-accent-h) var(--planner-accent-s) var(--planner-accent-l)
-  );
-  --palette-accent-emphasis: oklch(0.615 0.186 34.14);
+  /* Editing OFF / planning: accent hex is SOT. Literal copies (HTML theme-color, manifest.json,
+   * favicon/source SVG) can't read CSS vars; tests/runThemeColorSyncTests.js keeps them in sync. */
+  --palette-accent: #eb5528;
+  /* Filled buttons, link hovers, switch knob: one step darker than the accent, same hue. */
+  --palette-accent-emphasis: oklch(from var(--palette-accent) calc(l - 0.024) c h);
   /* Errors: deeper red-orange so it stays distinct from the warm accent. */
   --palette-error: oklch(62.948% 0.24291 13.529);
   /* Linked-recipe anchors: literal seed (same oklch as error); not var(--palette-error) so link can diverge. */
   --palette-link: oklch(59.858% 0.22636 21.993);
-  --palette-splash-screen-background: #ffccc2;
+  /* Pale tint of the accent hue (fixed lightness/chroma). */
+  --palette-splash-screen-background: oklch(from var(--palette-accent) 0.887 0.06 h);
 }
 
 :root {

@@ -844,7 +844,7 @@ function getTopLevelPageHref(pageId) {
   return `${key}.html`;
 }
 
-/** Planner layout off → editor (purple accent); planner layout on → planner chrome (#e55939 family). */
+/** Planner layout off → editor (purple accent); planner layout on → planner chrome (#eb5528 family). */
 function applyDocumentThemePlatform(planner = isPlannerModeEnabled()) {
   const root = document.documentElement;
   if (!(root instanceof HTMLElement)) return;
