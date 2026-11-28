@@ -146,8 +146,8 @@ function run() {
   const pwaHeadMarkers = [
     'apple-mobile-web-app-capable" content="yes"',
     'viewport-fit=cover',
-    'rel="manifest" href="manifest.json?v=2"',
-    'rel="apple-touch-icon" href="icons/icon-180.png?v=2"',
+    'rel="manifest" href="manifest.json?v=3"',
+    'rel="apple-touch-icon" href="icons/icon-180.png?v=3"',
     'rel="apple-touch-startup-image"',
   ];
   for (const page of pwaHtmlPages) {

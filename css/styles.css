@@ -1,5 +1,5 @@
 /*
- * Theme bundles: `editor` (purple accent) vs `planner` (orange accent #eb5528).
+ * Theme bundles: `editor` (purple accent) vs `planner` (orange accent #ff4500).
  * <html data-platform="editor"|"planner"> — main.js: planner layout off → editor chrome, on → planner.
  * Light surfaces: color-mix(in srgb, accent, white) for chip/pill wash.
  */
@@ -17,7 +17,7 @@
 :root[data-platform='planner'] {
   /* Editing OFF / planning: accent hex is SOT. Literal copies (HTML theme-color, manifest.json,
    * favicon/source SVG) can't read CSS vars; tests/runThemeColorSyncTests.js keeps them in sync. */
-  --palette-accent: #eb5528;
+  --palette-accent: #ff4500;
   /* Filled buttons, link hovers, switch knob: one step darker than the accent, same hue. */
   --palette-accent-emphasis: oklch(from var(--palette-accent) calc(l - 0.024) c h);
   /* Errors: deeper red-orange so it stays distinct from the warm accent. */

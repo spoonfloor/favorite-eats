@@ -3,21 +3,21 @@
   "short_name": "Eats!",
   "display": "standalone",
   "start_url": "./index.html",
-  "background_color": "#eb5528",
-  "theme_color": "#eb5528",
+  "background_color": "#ff4500",
+  "theme_color": "#ff4500",
   "icons": [
     {
-      "src": "icons/icon-180.png?v=2",
+      "src": "icons/icon-180.png?v=3",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "icons/icon-512.png?v=2",
+      "src": "icons/icon-512.png?v=3",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "icons/icon-512.png?v=2",
+      "src": "icons/icon-512.png?v=3",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
