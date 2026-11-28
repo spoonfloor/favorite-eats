@@ -160,6 +160,15 @@ function run() {
     }
   }
 
+  // iOS 27 blurs the top of a Home Screen app under `black-translucent`, even with the solid
+  // fixed app bar; WebKit asks for the tag to be dropped. iOS reads it when the app is added.
+  for (const page of fs.readdirSync(outputRoot).filter((name) => name.endsWith('.html'))) {
+    assert(
+      !readBuiltFile(page).includes('apple-mobile-web-app-status-bar-style'),
+      `${page} should not set apple-mobile-web-app-status-bar-style (iOS 27 top blur).`,
+    );
+  }
+
   console.log('Web build tests passed.');
 }
 
